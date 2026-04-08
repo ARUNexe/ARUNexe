@@ -1,4 +1,3 @@
 - 👋 Hi, I’m Arun kumar
-- 👀 I’m interested in app development , computer vision and  neural networks 
-- 🌱 I’m currently learning app development 
+- 👀 I’m interested in c/c++ and systems development 
 - 📫 reach me - gmail: arunkumar183103@gmail.com
