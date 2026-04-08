@@ -1,3 +1,3 @@
-- 👋 Hi, I’m Arun kumar
-- 👀 I’m interested in c/c++ and systems development 
-- 📫 reach me - gmail: arunkumar183103@gmail.com
+- Hi, I’m Arun kumar
+- I’m interested in c/c++ and systems development 
+- reach me - gmail: arunkumar183103@gmail.com
